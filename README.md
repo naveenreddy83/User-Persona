@@ -1,4 +1,4 @@
-# 📚️ Book Finder App 
+# 📚️ Book Finder App User persona
 
 ![BookFinder](https://github.com/kleberMRocha/BookFinderApp/blob/master/src/screenshot/01.png)
 
